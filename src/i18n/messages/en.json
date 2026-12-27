@@ -171,6 +171,8 @@
       }
     },
     "projects": {
+      "get": "GET",
+      "visit": "VISIT",
       "visitSite": "Visit site",
       "sourceCode": "Source code",
       "technologies": "Technologies",
